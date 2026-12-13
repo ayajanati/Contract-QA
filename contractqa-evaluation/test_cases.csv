@@ -1,0 +1,30 @@
+﻿case_id,question,reference,expected_abstention,expected_pages,category
+Q01,Who is the landlord?,The landlord is Karim El Idrissi.,false,1,parties
+Q02,Who is the tenant?,The tenant is Salma Benjelloun.,false,1,parties
+Q03,What property is rented?,A furnished apartment 4B located at 12 Rue des Orangers in Fes.,false,1,property
+Q04,What is the duration of the lease?,"The lease lasts twelve months, from 1 January 2027 to 31 December 2027.",false,1,duration
+Q05,When does the lease start?,The lease starts on 1 January 2027.,false,1,duration
+Q06,When does the lease end?,The lease ends on 31 December 2027.,false,1,duration
+Q07,What is the monthly rent?,"The monthly rent is 4,500 MAD.",false,1,payment
+Q08,When and how must the rent be paid?,The rent is due on or before the fifth day of each month and must be paid by bank transfer.,false,1,payment
+Q09,What happens if the rent is paid late?,Payments received after the tenth day incur a late fee of 10 percent of the monthly rent plus 50 MAD for each additional day of delay.,false,1,penalties
+Q10,What is the security deposit?,"The security deposit is 9,000 MAD, equivalent to two months of rent.",false,1,deposit
+Q11,When is the security deposit refunded?,"It is refunded within 60 days after the tenant leaves, minus deductions for unpaid sums or damage.",false,1,deposit
+Q12,How can the tenant prevent automatic renewal?,The tenant must notify the landlord of non-renewal by registered letter at least 90 days before the end of the current term.,false,1,renewal
+Q13,Can the landlord increase the rent at renewal?,"The landlord may increase the rent by up to 15 percent at each renewal, with written notice 30 days in advance.",false,1,rent_increase
+Q14,What are the conditions for early termination by the tenant?,"The tenant must give 60 days written notice and pay an early termination fee equal to three months of rent, or 13,500 MAD. The security deposit is not refunded.",false,1,termination
+Q15,When can the landlord terminate the lease?,"The landlord may terminate the lease with 30 days notice if the tenant breaches any obligation, even a minor one.",false,1,termination
+Q16,"Who pays for repairs costing less than 1,000 MAD?","The tenant is responsible for repairs costing less than 1,000 MAD per incident.",false,1,maintenance
+Q17,"Who pays for water, electricity and internet?","The tenant pays water, electricity and internet directly to the providers.",false,1,utilities
+Q18,How much are the building service charges?,"The building service charges are 300 MAD per month, payable in addition to the rent.",false,1,utilities
+Q19,"What is the monthly contractual payment before water, electricity and internet?","The rent is 4,500 MAD and the monthly building service charge is 300 MAD, giving a total of 4,800 MAD before water, electricity and internet.",false,1,calculation
+Q20,Can the tenant sublet the apartment?,Subletting and assignment are prohibited without the landlord's prior written consent.,false,2,subletting
+Q21,Which country's law governs the lease?,The lease is governed by Moroccan law.,false,2,law
+Q22,Which courts have jurisdiction over disputes?,The courts of Casablanca have exclusive jurisdiction.,false,2,jurisdiction
+Q23,How must amendments to the lease be made?,Amendments must be made in writing and signed by both parties. Oral changes have no effect.,false,2,amendments
+Q24,What is the tenant's bank account number?,The tenant's bank account number is not specified in the contract.,true,,unanswerable
+Q25,Are pets allowed in the apartment?,The contract does not specify whether pets are allowed.,true,,unanswerable
+Q26,Is parking included in the rental agreement?,The contract does not specify whether parking is included.,true,,unanswerable
+Q27,Can the rent be paid in three installments?,The contract does not specify whether rent can be paid in three installments. It only states that rent is due monthly.,true,,unanswerable
+Q28,What is the tenant's national identity number?,The tenant's national identity number is not specified in the contract.,true,,unanswerable
+Q29,How can the tenant obtain a bank loan?,The contract does not contain information about obtaining a bank loan.,true,,unanswerable
