@@ -1,0 +1,79 @@
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Java / Maven / Spring Boot
+# ==============================
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+*.log
+
+# ==============================
+# IDE files
+# ==============================
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+.sts4-cache/
+.vscode/
+
+# ==============================
+# Uploaded contract documents
+# ==============================
+**/storage/contracts/*
+
+# Keep the sample lease used for testing
+# Replace this filename with the exact filename you kept
+!backend/storage/contracts/sample-lease.pdf
+!backend/storage/contracts/.gitkeep
+
+# ==============================
+# Python
+# ==============================
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# RAGAS evaluation results
+/contractqa-evaluation/results/
+
+# ==============================
+# Node.js / Expo
+# ==============================
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+**/coverage/
+*.tsbuildinfo
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Local databases and backups
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
